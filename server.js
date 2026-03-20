@@ -5,7 +5,7 @@ import cors from "cors";
 const app = express();
 app.use(cors());
 
-const API_KEY = "TU_API_KEY_AQUI";
+const API_KEY = "a8522df943a723f685a5a434e8153272";
 
 app.get("/partido", async (req, res) => {
   const MATCH_ID = "1506045";
